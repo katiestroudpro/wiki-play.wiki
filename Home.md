@@ -1,4 +1,4 @@
-# Welcome to the wiki-play wiki!
+## Welcome to the wiki-play wiki!
 
 Boilerplate text. yadda yadda yadda
 
